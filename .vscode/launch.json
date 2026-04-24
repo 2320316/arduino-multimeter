@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/marcaaronafricano/Documents/GitHub/arduino-multimeter",
+      "program": "/Users/marcaaronafricano/Documents/GitHub/arduino-multimeter/build/Debug/outDebug"
+    }
+  ]
+}
